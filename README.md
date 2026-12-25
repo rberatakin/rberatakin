@@ -14,7 +14,9 @@
 
 I work at the intersection of engineering, business and AI, turning real-world needs into practical digital tools and systems.
 
-My approach is to understand the problem first, build a working prototype, measure the value it creates, and keep improving it.
+**See what is. Shape what should be.**
+
+I see the problem, imagine how it could work better, and give that vision a direction. I use AI and collaborate with people to bring ideas to life. The people who use what I build decide whether it matters.
 
 | Focus | What I explore |
 | :--- | :--- |
@@ -31,7 +33,9 @@ My approach is to understand the problem first, build a working prototype, measu
 
 ## Projects
 
-This is my growing public portfolio. Selected projects will appear here as they are tested, documented and ready to share.
+- **[Not Taker](https://github.com/rberatakin/not-taker)** — A free, open-source Windows meeting transcription and note-taking tool. [Explore the product](https://rberatakin.github.io/not-taker/).
+
+My BA Tools philosophy: *Works on its own. Connects on your terms.* Useful tools should be simple, independent, and open to integrations when users choose them.
 
 ---
 
